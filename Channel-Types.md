@@ -66,7 +66,7 @@ The following example code illustrates how the buffered channel does not block i
 	        messages.Send("buffered");
 	        messages.Send("channel");
 
-			messages.Close();
+	        messages.Close();
 	
 	        Console.WriteLine(messages.Receive().Message);
 	        Console.WriteLine(messages.Receive().Message);
