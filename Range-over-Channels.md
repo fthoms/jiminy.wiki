@@ -1,5 +1,5 @@
 ## Range over Channels
-Having understood what happens when a [channel is closed](Closing-a-Channel.md) we can move on to iterating over all messages in a channel.
+Having understood what happens when a [channel is closed](https://github.com/fthoms/jiminy/wiki/Closing-a-Channel) we can move on to iterating over all messages in a channel.
 
 Iterating over a channel is an operation that blocks until there is a message in the channel, or the channel closes.
 
