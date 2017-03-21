@@ -1,6 +1,7 @@
+## Channel Types
 There are two types of channels: buffered and unbuffered.
 
-## Unbuffered Channels
+### Unbuffered Channels
 An unbuffered channel has blocking send and receive primitives. That means sending a message will block until there is a receiver on the other end ready to process the message. This is illustrated in the following test:
 
     [Fact(DisplayName = "Blocking receive blocks until there is a message")]
